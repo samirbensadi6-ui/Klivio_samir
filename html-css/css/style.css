@@ -186,12 +186,9 @@ html{
     grid-template-columns:repeat(4,minmax(0,1fr))
 
 }.card{
-    border-radius:.5rem;
-    overflow:hidden;
-    background-color:#fff;
+    background-color:transparent;
     text-align:left;
     color:#152237;
-    box-shadow:0 0.25rem 0.75rem rgba(0,0,0,.12)
 
 }.card-media{
     position:relative
@@ -204,16 +201,17 @@ html{
 
 }.card-price{
     border-radius:9999px;
-    bottom:1rem;
+    bottom:-1.125rem;
     position:absolute;
-    right:1rem;
+    right:.75rem;
     background-color:#152237;
     font-size:1.125rem;
     font-weight:700;
     line-height:1.75rem;
     line-height:1;
     padding:.5rem .875rem;
-    color:#fff
+    color:#fff;
+    box-shadow:0 .25rem .75rem rgba(0,0,0,.25)
 
 }.card-price del{
     color:#d8d8d8;
@@ -227,7 +225,7 @@ html{
 }.card h3{
     font-size:1.375rem;
     line-height:1.2;
-    margin-top:1rem
+    margin-top:2rem
 
 }.card-author{
     font-size:.9375rem;
@@ -244,7 +242,7 @@ html{
     white-space:nowrap
 
 }.star-empty{
-    color:var(--muted)
+    color:#fff0b3
 
 }.card-text{
     font-size:.9375rem;
@@ -261,7 +259,19 @@ html{
     color:#fff
 
 }.courses-dark .card{
+    background-color:transparent;
+    color:#fff;
+    box-shadow:none
+
+}.courses-dark .card-price{
+    background-color:#fff;
     color:var(--dark)
+
+}.courses-dark .card-price del{
+    color:#667085
+
+}.courses-dark .star-empty{
+    color:#655d35
 
 }.reviews{
     padding:4rem 9.375rem; /* valeur 64px en haut/bas et 150px en gauche/droite*/
