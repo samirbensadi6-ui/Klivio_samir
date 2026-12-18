@@ -97,6 +97,7 @@ html{
 }.header form{
     border-radius:.25rem;
     border-width:2px;
+    border-style:solid;
     display:flex;
     height:2.5rem;
     width:33%;
